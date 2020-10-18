@@ -1,4 +1,3 @@
-# Requirements
 * [git](https://git-scm.com/)
     * git is used to clone the website project
     * it is also used to manage the Hugo themes
