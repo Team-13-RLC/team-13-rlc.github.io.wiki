@@ -1,5 +1,4 @@
-# Team-13-rlc website wiki wiki
 Table of contents
-* Requirements
+* [Requirements](https://github.com/Team-13-RLC/team-13-rlc.github.io/wiki/Requirements)
 * How to use Hugo
 * Markdown syntax
